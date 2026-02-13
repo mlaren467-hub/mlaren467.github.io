@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Forsaken Roblox Wiki</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Poppins', sans-serif;
+      background-color: #121212;
+      color: #f5f5f5;
+    }
+
+    a {
+      color: #00bfff;
+      text-decoration: none;
+      transition: color 0.3s ease;
+    }
+    a:hover {
+      color: #dc143c;
+    }
+
+    /* Sidebar */
+    .sidebar {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 220px;
+      height: 100%;
+      background: #1e1e1e;
+      padding-top: 20px;
+      overflow-y: auto;
+    }
+    .sidebar h2 {
+      text-align: center;
+      color: #00bfff;
+    }
+    .sidebar a {
+      display: block;
+      padding: 12px 20px;
+      transition: background 0.3s ease;
+    }
+    .sidebar a:hover {
+      background: #2a2a2a;
+    }
+
+    /* Main Content */
+    .main {
+      margin-left: 240px;
+      padding: 20px;
+    }
+
+    /* Hero Banner */
+    .hero {
+      background: url('https://forsaken.miraheze.org/wiki/File:ForsakenLogo.png') center/cover no-repeat;
+      height: 300px;
+      border-radius: 12px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #fff;
+      font-size: 2.5em;
+      font-weight: bold;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.6);
+    }
+
+    /* Wiki Cards */
+    .wiki-card {
+      background: #1e1e1e;
+      border-radius: 12px;
+      padding: 20px;
+      margin: 20px 0;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+    .wiki-card:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 12px 24px rgba(0,0,0,0.6);
+    }
+    .wiki-img {
+      width: 100%;
+      border-radius: 10px;
+      transition: transform 0.3s ease;
+    }
+    .wiki-img:hover {
+      transform: scale(1.05);
+    }
+    .wiki-title {
+      color: #00bfff;
+      margin-top: 15px;
+    }
+
+    /* Toggle Button */
+    .toggle-btn {
+      position: fixed;
+      bottom: 20px;
+      right: 20px;
+      background: #00bfff;
+      color: #121212;
+      border: none;
+      padding: 10px 15px;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: background 0.3s ease;
+    }
+    .toggle-btn:hover {
+      background: #dc143c;
+      color: #fff;
+    }
+
+    .light-mode {
+      background-color: #f5f5f5;
+      color: #121212;
+    }
+    .light-mode .sidebar {
+      background: #e0e0e0;
+    }
+    .light-mode .wiki-card {
+      background: #fff;
+      color: #121212;
+    }
+  </style>
+</head>
+<body>
+  <!-- Sidebar -->
+  <div class="sidebar">
+    <h2>Forsaken Wiki</h2>
+    <a href="#lore">Lore</a>
+    <a href="#survivors">Survivors</a>
+    <a href="#killers">Killers</a>
+    <a href="#maps">Maps</a>
+    <a href="#items">Items</a>
+  </div>
+
+  <!-- Main Content -->
+  <div class="main">
+    <div class="hero">Forsaken Roblox</div>
+
+    <div id="lore" class="wiki-card">
+      <img src="https://forsaken.miraheze.org/wiki/File:ForsakenLore.png" 
+           alt="Forsaken Lore" class="wiki-img">
+      <h2 class="wiki-title">Lore</h2>
+      <p>Forsaken is a survival horror Roblox game where survivors must escape terrifying killers. The lore explores the dark origins of the Forsaken realm...</p>
+    </div>
+
+    <div id="survivors" class="wiki-card">
+      <img src="https://forsaken.miraheze.org/wiki/File:007n7render.png" 
+           alt="Forsaken Survivor 007n7" class="wiki-img">
+      <h2 class="wiki-title">Survivors</h2>
+      <p>Survivors are tasked with repairing generators, unlocking doors, and escaping the killers. Each survivor has unique abilities and traits...</p>
+    </div>
+
+    <div id="killers" class="wiki-card">
+      <img src="https://forsaken.miraheze.org/wiki/File:1x1x1x1Front.png" 
+           alt="Forsaken Killer 1x1x1x1" class="wiki-img">
+      <h2 class="wiki-title">Killers</h2>
+      <p>Killers are powerful entities with unique powers. They hunt survivors across maps, using abilities to trap, chase, and eliminate...</p>
+    </div>
+
+    <div id="maps" class="wiki-card">
+      <img src="https://forsaken.miraheze.org/wiki/File:BloodmanorMap.png" 
+           alt="Forsaken Map Bloodmanor" class="wiki-img">
+      <h2 class="wiki-title">Maps</h2>
+       eerie maps filled with traps, hiding spots, and atmospheric horror. Each map challenges survivors differently...</p>
+    </div>
+
+    <div id="items" class="wiki-card">
+      <img src="https://forsaken.miraheze.org/wiki/File:SurvivorSkin.png" 
+           alt="Forsaken Survivor Skin" class="wiki-img">
+      <h2 class="wiki-title">Items & Skins</h2>
+      <p>Items like medkits, flashlights, and skins help survivors survive longer and escape killers. Each item has strategic uses...</p>
+    </div>
+  </div>
+
+  <!-- Toggle Button -->
+  <button class="toggle-btn" onclick="toggleMode()">Toggle Mode</button>
+
+  <script>
+    function toggleMode() {
+      document.body.classList.toggle('light-mode');
+    }
+  </script>
+</body>
+</html>
